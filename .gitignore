@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Local settings and secrets
+.env
+.env.*
+!.env.example
+
+# Runtime artifacts
+data/
+output/
+*.db
+*.sqlite
+*.sqlite3
+screen.png
+temp_voice.wav
+temp_interrupt.wav
+*.log
+
+# Local voice samples and generated audio
+*.wav
+!voices/README.md
+!voices/.gitkeep
+voices/YOURVOIS.txt
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

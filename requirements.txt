@@ -1,0 +1,16 @@
+ollama
+sounddevice
+soundfile
+webrtcvad-wheels
+faster-whisper
+TTS==0.22.0
+transformers==4.43.4
+torch
+torchaudio
+pyautogui
+pygetwindow
+pyperclip
+keyboard
+mss
+pillow
+numpy==1.26.4
