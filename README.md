@@ -1,10 +1,10 @@
 # Fantik Local Voice Assistant
 
-Fantik is a local Windows voice assistant prototype for PC automation, Russian voice commands, Ollama-based reasoning, speech recognition, text-to-speech, screen reading and file search.
+Fantik is an experimental local Windows voice assistant prototype for PC automation, Russian voice commands, Ollama-based reasoning, speech recognition, text-to-speech, screen reading and file search.
 
-This project was created, tuned and optimized by Denis Geide for his own workstation. The public version is intended as a base that other people can download, study, fork and adapt to their own PC, devices, models, paths and workflow.
+This project was created, tuned and optimized by Denis Geide for a personal Windows workstation. The public version is intended as a base that users can download, study, fork and adapt to their own PC, devices, models, paths and workflow.
 
-> Experimental project notice: Fantik is not a finished product. It is an unfinished personal experiment/prototype that I built when I had limited time. Some parts are rough, some features may break, and the project is published as-is so other people can study it, reuse ideas, fork it and adapt it for their own setup.
+> Experimental project notice: Fantik is not a finished product. It is an unfinished personal experiment/prototype that was built with limited development time. Some parts are rough, some features may break, and the project is published as-is so users can study it, reuse ideas, fork it and adapt it for their own setup.
 
 > The repository should not include personal voice samples, generated audio, screenshots, virtual environments, local file indexes, secrets, private data or machine-specific runtime artifacts.
 
@@ -23,41 +23,29 @@ This project was created, tuned and optimized by Denis Geide for his own worksta
 
 ## Personal Optimization Notice
 
-I built and optimized this project around my own Windows PC and daily workflow.
+This project was built and optimized around a specific personal Windows PC and daily workflow.
 
-The default configuration reflects my local setup:
+The default configuration reflects that local setup:
 
 - Windows-first automation through PyAutoGUI and pygetwindow;
 - RTX/NVIDIA-oriented local AI workflow;
 - optional CUDA 12.8 PyTorch setup for newer NVIDIA GPUs;
-- Ollama model priority optimized for my local hardware;
+- Ollama model priority optimized for local high-performance hardware;
 - microphone auto-selection tuned for NVIDIA Broadcast;
 - file indexing defaults for `C:/` and `D:/`;
-- app launch aliases for programs I use often;
+- app launch aliases for frequently used programs;
 - Russian wake words and command phrases;
 - local XTTS voice sample expected at `voices/friend.wav`.
 
 If you use this project on another machine, treat it as a customizable foundation. You should review `config.py`, environment variables, app paths, model names, microphone settings and file indexing roots before running it for real work.
 
-My broader developer workspace and PC setup context is documented here:
-
-```text
-https://github.com/DenisGeide/denis-geide-workspace
-```
+Developer workspace and PC setup context: [DenisGeide/denis-geide-workspace](https://github.com/DenisGeide/denis-geide-workspace)
 
 ## Repository
 
-Recommended public repository format:
+Public repository: [DenisGeide/fantik-local-voice-assistant](https://github.com/DenisGeide/fantik-local-voice-assistant)
 
-```text
-DenisGeide/fantik-local-voice-assistant
-```
-
-Workspace/setup reference:
-
-```text
-https://github.com/DenisGeide/denis-geide-workspace
-```
+Workspace/setup reference: [DenisGeide/denis-geide-workspace](https://github.com/DenisGeide/denis-geide-workspace)
 
 This Fantik project is better as a separate public repo, because it contains runnable source code, dependencies and setup instructions. The workspace repository above is linked as context for the machine and workflow this prototype was built around.
 
@@ -123,7 +111,7 @@ ollama pull qwen3.6:35b
 
 ## Optional CUDA 12.8 Setup
 
-This project can work with CUDA-enabled PyTorch builds. My local setup was tuned around a newer NVIDIA GPU workflow where CUDA 12.8/nightly PyTorch may be needed.
+This project can work with CUDA-enabled PyTorch builds. The original local setup was tuned around a newer NVIDIA GPU workflow where CUDA 12.8/nightly PyTorch may be needed.
 
 Use this only if your GPU, drivers and PyTorch build require it:
 
